@@ -1,0 +1,16 @@
+{
+  "name": "Test External Agent",
+  "description": "Test agent for A2A interoperability.",
+  "version": "1.0.0",
+  "protocol": "A2A",
+  "capabilities": [
+    {
+      "name": "chat",
+      "description": "Basic chat capability"
+    }
+  ],
+  "endpoint": {
+    "url": "https://example.com/a2a",
+    "method": "POST"
+  }
+}
